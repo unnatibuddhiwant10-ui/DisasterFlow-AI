@@ -122,7 +122,7 @@ function RiskMap({ nodes = [] }) {
                   {node.grid_id}
                 </strong>
                 <br />
-                {risk} • Priority #{node.priority_rank}
+                {risk} - Priority #{node.priority_rank}
               </Tooltip>
 
               <Popup>
@@ -212,7 +212,7 @@ function RiskMap({ nodes = [] }) {
                       <span>
                         {Number(
                           node.slope_degrees || 0
-                        ).toFixed(2)}°
+                        ).toFixed(2)}&deg;
                       </span>
                     </p>
 
